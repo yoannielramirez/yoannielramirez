@@ -1,3 +1,19 @@
+<div align="right">
+<table>
+<tr>
+<td align="center"><strong>🌐 LANGUAGE</strong></td>
+<td align="center">
+<strong>🇺🇸 ENGLISH</strong><br/>
+<sub>● CURRENT</sub>
+</td>
+<td align="center">
+<a href="README.es.md">🇪🇸 ESPAÑOL</a><br/>
+<sub>Switch language</sub>
+</td>
+</tr>
+</table>
+</div>
+
 <div align="center">
 
 # Hey, I'm Yoanniel 👋
@@ -38,32 +54,34 @@ I believe great software is built on strong fundamentals, thoughtful architectur
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts" alt="JavaScript and TypeScript" />
 </p>
 
 ### Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
 </p>
+
+**Also working with:** REST APIs, WebSockets, JWT Authentication, and Real-Time Applications.
 
 ### Databases & Caching
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,prisma" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,prisma" alt="PostgreSQL, MySQL, MongoDB, Redis and Prisma" />
 </p>
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,html,css" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,html,css" alt="React, HTML and CSS" />
 </p>
 
 ### Tools & Environment
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" alt="Git, GitHub, Docker, Linux and VS Code" />
 </p>
 
 ---
@@ -83,7 +101,7 @@ I believe great software is built on strong fundamentals, thoughtful architectur
 
 ## 🚀 Featured Projects
 
-A selection of projects showcasing my engineering approach, technical skills, and continuous development.
+A selection of projects showcasing my engineering approach, technical skills, and ability to build software solutions.
 
 **More projects coming soon.**
 
@@ -93,13 +111,13 @@ A selection of projects showcasing my engineering approach, technical skills, an
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=yoannielramirez&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=yoannielramirez&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoannielramirez&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoannielramirez&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yoannielramirez&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yoannielramirez&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -110,7 +128,7 @@ A selection of projects showcasing my engineering approach, technical skills, an
 <div align="center">
 
 <a href="https://github.com/yoannielramirez">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 </div>
