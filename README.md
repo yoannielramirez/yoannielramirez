@@ -1,74 +1,88 @@
-# Hey, I'm yoa-dev 👋
+\<h1 align="center">Hey, I'm yoa-dev 👋\</h1>
 
-### Software Engineer | Backend Engineering
+\<h3 align="center">Software Engineer | Backend Engineering\</h3>
 
-I focus on designing and building reliable, scalable, and maintainable software systems.
+\<p align="center">
+&#x20; Focused on building reliable, scalable and maintainable software systems.
+\</p>
 
-My main interests include backend development, software architecture, databases, distributed systems, and artificial intelligence.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Backend%20Engineering-Primary%20Focus-007ACC?style=for-the-badge](https://img.shields.io/badge/Backend%20Engineering-Primary%20Focus-007ACC?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Open%20to-Learning-00C853?style=for-the-badge](https://img.shields.io/badge/Open%20to-Learning-00C853?style=for-the-badge)" />
+\</p>
 
 ---
 
-### 🧠 About Me
+## 👨‍💻 About Me
 
-- Focused on Backend Engineering and Software Architecture.
+- Software Engineer focused on Backend Engineering.
 - Building applications with TypeScript and Node.js.
-- Interested in scalable systems and distributed architectures.
-- Continuously strengthening my computer science and software engineering fundamentals.
-- Exploring the intersection of backend engineering and AI.
+- Interested in software architecture and scalable systems.
+- Strengthening my computer science and engineering fundamentals.
+- Exploring distributed systems and AI engineering.
 
 ---
 
-### ⚙️ Tech Stack
+## 🛠️ Technologies & Tools
 
-**Languages**
-- JavaScript
-- TypeScript
+### Languages
 
-**Backend**
-- Node.js
-- Express.js
-- REST APIs
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
+\</p>
 
-**Frontend**
-- React
+### Backend Development
 
-**Databases & ORM**
-- PostgreSQL
-- Prisma
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)" />
+\</p>
 
-**Tools**
-- Git
-- GitHub
-- Linux
-- Docker
+### Frontend Development
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
+\</p>
+
+### Databases
+
+\<p>   \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)" /> \</p>
+
+### Tools & Environment
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />
+\</p>
 
 ---
 
-### 🎯 Current Focus
+## 🎯 Current Focus
 
 - Advanced Backend Engineering
-- Database Design and Optimization
+- Database Design & Optimization
 - Software Architecture
-- Data Structures and Algorithms
+- Data Structures & Algorithms
 - Distributed Systems
-- AI Engineering and AI Agents
+- AI Engineering & Intelligent Agents
 
 ---
 
-### 🚀 Projects
+## 🚀 Featured Projects
 
-I use this space to document my progress, experiment with technologies, and build software engineering projects.
-
-More projects coming soon.
+Coming soon...
 
 ---
 
-### 📊 GitHub
+## 📊 GitHub Statistics
 
-[Explore my repositories](https://github.com/yoa-dev?tab=repositories)
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=yoa-dev&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=yoa-dev\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yoa-dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=yoa-dev\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-### 💡 Philosophy
+\<h3 align="center">Engineering solutions. Building systems. Solving problems.\</h3>
 
-> Engineering solutions. Building systems. Solving problems.
