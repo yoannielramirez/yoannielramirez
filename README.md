@@ -2,7 +2,7 @@
 
 # Hey, I'm Yoanniel 👋
 
-### Backend Engineer in Progress | Software Developer
+### Backend Engineer | Software Developer
 
 Building reliable systems, mastering backend engineering, and exploring the future of software development.
 
@@ -18,7 +18,7 @@ Building reliable systems, mastering backend engineering, and exploring the futu
 
 ## 👨‍💻 About Me
 
-I'm a software development student passionate about building scalable, efficient, and maintainable applications.
+I'm a software development passionate about building scalable, efficient, and maintainable applications.
 
 My main focus is **Backend Engineering**, where I'm developing strong foundations in:
 
