@@ -48,8 +48,6 @@ I believe great software is built on strong fundamentals, thoughtful architectur
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-**Also working with:** REST APIs, WebSockets, JWT Authentication, and Real-Time Applications.
-
 ### Databases & Caching
 
 <p>
