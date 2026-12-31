@@ -1,22 +1,17 @@
 <div align="right">
-
-<table> <tr> <td align="center"><strong>🌐 IDIOMA</strong></td> <td align="center">
-
-<a href="README.md">🇺🇸 ENGLISH</a>
-
+<table>
+<tr>
+<td align="center"><strong>🌐 IDIOMA</strong></td>
+<td align="center">
+<a href="README.md">🇺🇸 ENGLISH</a><br/>
 <sub>Cambiar idioma</sub>
-
 </td>
 <td align="center">
-
-<strong>🇪🇸 ESPAÑOL</strong>
-
+<strong>🇪🇸 ESPAÑOL</strong><br/>
 <sub>● ACTUAL</sub>
-
 </td>
 </tr>
 </table>
-
 </div>
 
 <div align="center">
@@ -33,6 +28,8 @@ Construyendo aplicaciones escalables, diseñando sistemas robustos y explorando 
 
 </div>
 
+---
+
 ## 👨‍💻 Sobre mí
 
 Soy un desarrollador de software apasionado por la ingeniería backend, la arquitectura de sistemas y la creación de soluciones de software confiables.
@@ -41,21 +38,17 @@ Mi enfoque principal es desarrollar sistemas backend eficientes, escalables y f�
 
 Mis principales áreas de interés y desarrollo son:
 
-Desarrollo Backend y diseño de APIs.
-
-Comunicación en tiempo real mediante WebSockets.
-
-Diseño y optimización de bases de datos.
-
-Autenticación y seguridad de aplicaciones.
-
-Arquitectura de software y patrones de diseño.
-
-Sistemas distribuidos y escalabilidad.
-
-Inteligencia Artificial y agentes inteligentes.
+- Desarrollo Backend y diseño de APIs.
+- Comunicación en tiempo real mediante WebSockets.
+- Diseño y optimización de bases de datos.
+- Autenticación y seguridad de aplicaciones.
+- Arquitectura de software y patrones de diseño.
+- Sistemas distribuidos y escalabilidad.
+- Inteligencia Artificial y agentes inteligentes.
 
 Creo que el buen software se construye sobre fundamentos sólidos, una arquitectura bien pensada y una mejora continua.
+
+---
 
 ## 🛠️ Tecnologías y herramientas
 
@@ -71,7 +64,7 @@ Creo que el buen software se construye sobre fundamentos sólidos, una arquitect
   <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js y Express" />
 </p>
 
-También trabajo con: APIs REST, WebSockets, autenticación JWT y aplicaciones en tiempo real.
+**También trabajo con:** APIs REST, WebSockets, autenticación JWT y aplicaciones en tiempo real.
 
 ### Bases de datos y caché
 
@@ -88,32 +81,31 @@ También trabajo con: APIs REST, WebSockets, autenticación JWT y aplicaciones e
 ### Herramientas y entorno de desarrollo
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" alt="Git, GitHub, Docker, Linux y VS Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" alt="Git, GitHub, Docker y Linux" />
 </p>
+
+---
 
 ## 🎯 Enfoque actual
 
-Ingeniería Backend avanzada.
+- Ingeniería Backend avanzada.
+- Desarrollo de APIs escalables.
+- Arquitectura de bases de datos y optimización del rendimiento.
+- Sistemas en tiempo real con WebSockets.
+- Estructuras de datos y algoritmos.
+- Arquitectura de software y diseño de sistemas.
+- Sistemas distribuidos.
+- Ingeniería de IA y agentes inteligentes.
 
-Desarrollo de APIs escalables.
-
-Arquitectura de bases de datos y optimización del rendimiento.
-
-Sistemas en tiempo real con WebSockets.
-
-Estructuras de datos y algoritmos.
-
-Arquitectura de software y diseño de sistemas.
-
-Sistemas distribuidos.
-
-Ingeniería de IA y agentes inteligentes.
+---
 
 ## 🚀 Proyectos destacados
 
 Una selección de proyectos que reflejan mi enfoque de ingeniería, habilidades técnicas y capacidad para desarrollar soluciones de software.
 
-Próximamente, nuevos proyectos.
+**Próximamente, nuevos proyectos.**
+
+---
 
 ## 📊 Estadísticas de GitHub
 
@@ -129,6 +121,8 @@ Próximamente, nuevos proyectos.
 
 </div>
 
+---
+
 ## 📫 Conecta conmigo
 
 <div align="center">
@@ -139,10 +133,12 @@ Próximamente, nuevos proyectos.
 
 </div>
 
+---
+
 <div align="center">
 
-Diseñando soluciones. Construyendo sistemas. Resolviendo problemas.
+### Diseñando soluciones. Construyendo sistemas. Resolviendo problemas.
 
-Siempre aprendiendo. Siempre construyendo.
+**Siempre aprendiendo. Siempre construyendo.**
 
 </div>
