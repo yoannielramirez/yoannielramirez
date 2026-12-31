@@ -1,88 +1,125 @@
-\<h1 align="center">Hey, I'm yoa-dev 👋\</h1>
+<div align="center">
 
-\<h3 align="center">Software Engineer | Backend Engineering\</h3>
+# Hey, I'm Yoanniel 👋
 
-\<p align="center">
-&#x20; Focused on building reliable, scalable and maintainable software systems.
-\</p>
+### Backend Engineer in Progress | Software Developer
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Backend%20Engineering-Primary%20Focus-007ACC?style=for-the-badge](https://img.shields.io/badge/Backend%20Engineering-Primary%20Focus-007ACC?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Open%20to-Learning-00C853?style=for-the-badge](https://img.shields.io/badge/Open%20to-Learning-00C853?style=for-the-badge)" />
-\</p>
+Building reliable systems, mastering backend engineering, and exploring the future of software development.
+
+<br/>
+
+<a href="https://github.com/yoannielramirez">
+  <img src="https://komarev.com/ghpvc/?username=yoannielramirez&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</a>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- Software Engineer focused on Backend Engineering.
-- Building applications with TypeScript and Node.js.
-- Interested in software architecture and scalable systems.
-- Strengthening my computer science and engineering fundamentals.
-- Exploring distributed systems and AI engineering.
+I'm a software development student passionate about building scalable, efficient, and maintainable applications.
+
+My main focus is **Backend Engineering**, where I'm developing strong foundations in:
+
+- Backend architecture and API development.
+- Database design and optimization.
+- Data structures and algorithms.
+- Authentication and application security.
+- Distributed systems and system design.
+- Artificial Intelligence and intelligent agents.
+
+I believe that becoming a great engineer starts with understanding the fundamentals and continuously improving through practice.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
 ### Languages
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts" />
+</p>
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma" />
+</p>
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css" />
+</p>
 
 ### Databases
 
-\<p>   \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgresql" />
+</p>
 
 ### Tools & Environment
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
+</p>
 
 ---
 
 ## 🎯 Current Focus
 
-- Advanced Backend Engineering
-- Database Design & Optimization
-- Software Architecture
-- Data Structures & Algorithms
-- Distributed Systems
-- AI Engineering & Intelligent Agents
+- Advanced JavaScript and TypeScript.
+- Building robust backend applications with Node.js.
+- PostgreSQL and database architecture.
+- Software design principles and clean architecture.
+- Data structures and algorithms.
+- Distributed systems.
+- AI engineering and autonomous agents.
 
 ---
 
 ## 🚀 Featured Projects
 
-Coming soon...
+I'm currently working on improving my engineering skills through practical projects.
+
+More projects coming soon.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=yoa-dev&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=yoa-dev\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yoa-dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=yoa-dev\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=yoannielramirez&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoannielramirez&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yoannielramirez&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-\<h3 align="center">Engineering solutions. Building systems. Solving problems.\</h3>
+## 📫 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/yoannielramirez">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### Engineering solutions. Building systems. Solving problems.
+
+*Always learning. Always building.*
+
+</div>
 
