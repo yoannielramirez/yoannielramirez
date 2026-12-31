@@ -2,15 +2,13 @@
 
 # Hey, I'm Yoanniel 👋
 
-### Backend Engineer | Software Developer
+### Backend Developer | Software Engineer
 
-Building reliable systems, mastering backend engineering, and exploring the future of software development.
+Building scalable applications, designing robust systems, and exploring the future of software engineering.
 
 <br/>
 
-<a href="https://github.com/yoannielramirez">
-  <img src="https://komarev.com/ghpvc/?username=yoannielramirez&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=yoannielramirez&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 
 </div>
 
@@ -18,24 +16,27 @@ Building reliable systems, mastering backend engineering, and exploring the futu
 
 ## 👨‍💻 About Me
 
-I'm a software development passionate about building scalable, efficient, and maintainable applications.
+I'm a software developer passionate about backend engineering, system architecture, and building reliable software solutions.
 
-My main focus is **Backend Engineering**, where I'm developing strong foundations in:
+My primary focus is developing efficient, scalable, and maintainable backend systems using modern technologies and engineering principles.
 
-- Backend architecture and API development.
-- Database design and optimization.
-- Data structures and algorithms.
-- Authentication and application security.
-- Distributed systems and system design.
-- Artificial Intelligence and intelligent agents.
+Areas of interest and expertise:
 
-I believe that becoming a great engineer starts with understanding the fundamentals and continuously improving through practice.
+- Backend Development and API Design.
+- Real-Time Communication and WebSockets.
+- Database Design and Optimization.
+- Authentication and Application Security.
+- Software Architecture and Design Patterns.
+- Distributed Systems and Scalability.
+- Artificial Intelligence and Intelligent Agents.
+
+I believe great software is built on strong fundamentals, thoughtful architecture, and continuous improvement.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,ts" />
@@ -44,19 +45,21 @@ I believe that becoming a great engineer starts with understanding the fundament
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+**Also working with:** REST APIs, WebSockets, JWT Authentication, and Real-Time Applications.
+
+### Databases & Caching
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,prisma" />
 </p>
 
 ### Frontend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,html,css" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgresql" />
 </p>
 
 ### Tools & Environment
@@ -69,21 +72,22 @@ I believe that becoming a great engineer starts with understanding the fundament
 
 ## 🎯 Current Focus
 
-- Advanced JavaScript and TypeScript.
-- Building robust backend applications with Node.js.
-- PostgreSQL and database architecture.
-- Software design principles and clean architecture.
-- Data structures and algorithms.
-- Distributed systems.
-- AI engineering and autonomous agents.
+- Advanced Backend Engineering.
+- Scalable API Development.
+- Database Architecture and Performance Optimization.
+- Real-Time Systems with WebSockets.
+- Data Structures and Algorithms.
+- Software Architecture and System Design.
+- Distributed Systems.
+- AI Engineering and Intelligent Agents.
 
 ---
 
 ## 🚀 Featured Projects
 
-I'm currently working on improving my engineering skills through practical projects.
+A selection of projects showcasing my engineering approach, technical skills, and continuous development.
 
-More projects coming soon.
+**More projects coming soon.**
 
 ---
 
@@ -119,7 +123,6 @@ More projects coming soon.
 
 ### Engineering solutions. Building systems. Solving problems.
 
-*Always learning. Always building.*
+**Always learning. Always building.**
 
 </div>
-
