@@ -1,4 +1,4 @@
-<div align="right">   \<a href="README.md">🇺🇸 English\</a> |   \<a href="README.es.md">🇪🇸 Español\</a> \</div>
+<div align="right">   <a href="README.md">🇺🇸 English</a> |   <a href="README.es.md">🇪🇸 Español</a> </div>
 
 <div align="center">
 
